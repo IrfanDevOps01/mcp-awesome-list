@@ -112,6 +112,7 @@
 | 34 | Stripe MCP | Payments, billing, subscriptions | Official (Stripe) | [Hosted](https://mcp.stripe.com) |
 | 35 | PayPal MCP | Payment processing | Official (PayPal) | [Hosted](https://mcp.paypal.com/sse) |
 | 36 | Shopify MCP | E-commerce, store management | Official (Shopify) | [Hosted](https://mcp.shopify.com/sse) |
+| 36b | IMBA Wallet MCP | Prepaid virtual Visa/MC cards, 150+ eSIMs, ~20k gift cards & KYT checks (zero crypto withdrawals) | Official (MIT) | [Hosted](https://imbawallet.com/mcp/docs) |
 
 ---
 
