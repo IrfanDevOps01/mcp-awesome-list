@@ -124,6 +124,7 @@
 | 39 | Figma MCP | Design handoff, inspect designs | Official (Figma) | [GitHub](https://github.com/nichochar/figma-mcp) |
 | 40 | Fetch MCP | HTTP requests, API calls | Official (MCP) | [GitHub](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) |
 | 41 | Memory MCP | Persistent knowledge graph | Official (MCP) | [GitHub](https://github.com/modelcontextprotocol/servers/tree/main/src/memory) |
+| Local photographic memory for your Mac and your AI agents. | ReMynd | - | Productivity | [remyndai.com](https://github.com/move37-com/remynd-mcp) |
 
 ---
 
